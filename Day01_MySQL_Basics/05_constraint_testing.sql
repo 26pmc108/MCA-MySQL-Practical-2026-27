@@ -4,7 +4,7 @@ Course   : MySQL Practical
 Session  : Day 01 - MySQL Basics
 Topic    : Constraint Testing
 Purpose  : Tests different constraints in MySQL
-Author   : Your Name
+Author   : Alan sobin
 */
 
 USE college_db;

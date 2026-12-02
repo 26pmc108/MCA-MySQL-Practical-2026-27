@@ -4,7 +4,7 @@ Course   : MySQL Practical
 Session  : Day 01 - MySQL Basics
 Topic    : Course Table Creation
 Purpose  : Creates a Course table with constraints
-Author   : Your Name
+Author   : Alan Sobin
 */
 
 -- Select the database
