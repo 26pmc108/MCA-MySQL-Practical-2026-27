@@ -147,4 +147,3 @@ SELECT * FROM doctor;
 SELECT * FROM patient;
 SELECT * FROM appointment;
  
-
