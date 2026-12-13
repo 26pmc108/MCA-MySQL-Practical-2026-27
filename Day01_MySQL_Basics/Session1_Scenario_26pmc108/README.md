@@ -3,7 +3,7 @@
 **Course:** MySQL Practical  
 **Session:** Day 01 - MySQL Basics  
 **Topic:** CityCare Hospital Database Design  
-**Author:**  
+**Author:** Alan Sobin
 **Date:** 06 December 2026
 
 ## 1. Project Overview
