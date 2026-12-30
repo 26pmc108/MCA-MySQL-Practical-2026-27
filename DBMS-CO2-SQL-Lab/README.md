@@ -51,28 +51,28 @@ The activities use the `college_db` database and the following tables:
 | 01 | INSERT Commands | Insert student, training programme, and registration records. | Completed |
 | 02 | UPDATE Commands | Modify student details, programme fees, scores, and registration status. | Completed |
 | 03 | DELETE Commands | Delete selected registrations and verify remaining records. | Completed |
-| 04 | INSERT Using Subquery | Insert eligible students into the scholarship table using a subquery. | Pending |
-| 05 | COMMIT Transaction | Perform database changes and permanently save them using COMMIT. | Pending |
-| 06 | ROLLBACK Transaction | Perform database changes and undo them using ROLLBACK. | Pending |
+| 04 | INSERT Using Subquery | Insert eligible students into the scholarship table using a subquery. |  Completed |
+| 05 | COMMIT Transaction | Perform database changes and permanently save them using COMMIT. | Completed |
+| 06 | ROLLBACK Transaction | Perform database changes and undo them using ROLLBACK. | Completed |
 
 ### Part B – Basic SELECT Statements and Operators
 
 | No. | Activity | Description | Status |
 |---|---|---|---|
-| 07 | Simple SELECT | Retrieve all records and selected columns from tables. | Pending |
-| 08 | Arithmetic Operators | Perform calculations using SQL arithmetic operators. | Pending |
-| 09 | DISTINCT | Retrieve unique values from selected columns. | Pending |
-| 10 | Comparison Operators | Filter records using comparison operators. | Pending |
-| 11 | BETWEEN Operator | Retrieve records within a specified range. | Pending |
-| 12 | IN Operator | Retrieve records matching multiple specified values. | Pending |
-| 13 | ALL Operator | Compare values against all values returned by a subquery. | Pending |
-| 14 | LIKE Operator | Search records using pattern matching. | Pending |
-| 15 | NULL Values | Identify and retrieve records containing NULL values. | Pending |
-| 16 | AND Operator | Retrieve records satisfying multiple conditions. | Pending |
-| 17 | OR Operator | Retrieve records satisfying at least one condition. | Pending |
-| 18 | NOT Operator | Retrieve records that do not satisfy a condition. | Pending |
-| 19 | Combined Queries | Combine multiple SQL conditions and operators. | Pending |
-| 20 | Placement Challenge | Solve a consolidated placement management SQL challenge. | Pending |
+| 07 | Simple SELECT | Retrieve all records and selected columns from tables. | Completed |
+| 08 | Arithmetic Operators | Perform calculations using SQL arithmetic operators. | Completed |
+| 09 | DISTINCT | Retrieve unique values from selected columns. | Completed |
+| 10 | Comparison Operators | Filter records using comparison operators. | Completed |
+| 11 | BETWEEN Operator | Retrieve records within a specified range. | Completed |
+| 12 | IN Operator | Retrieve records matching multiple specified values. | Completed |
+| 13 | ALL Operator | Compare values against all values returned by a subquery. | Completed |
+| 14 | LIKE Operator | Search records using pattern matching. | Completed |
+| 15 | NULL Values | Identify and retrieve records containing NULL values. | Completed |
+| 16 | AND Operator | Retrieve records satisfying multiple conditions. | Completed |
+| 17 | OR Operator | Retrieve records satisfying at least one condition. | Completed |
+| 18 | NOT Operator | Retrieve records that do not satisfy a condition. | Completed |
+| 19 | Combined Queries | Combine multiple SQL conditions and operators. | Completed |
+| 20 | Placement Challenge | Solve a consolidated placement management SQL challenge. | Completed |
 
 ---
 
